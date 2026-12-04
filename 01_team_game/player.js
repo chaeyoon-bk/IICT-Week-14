@@ -8,6 +8,15 @@ function updatePlayer() {
 }
 
 function drawPlayer() {
-  fill(50, 100, 255);
-  circle(playerX, playerY, 40);
+  stroke(50, 100, 255);
+  strokeWeight(3);
+
+
+  line(playerX - 23, playerY - 13, playerX + 23, playerY - 13);
+  line(playerX - 23, playerY - 13, playerX - 17, playerY + 21);
+  line(playerX + 23, playerY - 13, playerX + 17, playerY + 21);
+  line(playerX - 17, playerY + 21, playerX + 17, playerY + 21);
+
+  line(playerX - 20, playerY, playerX + 20, playerY);
+  line(playerX - 18, playerY + 9, playerX + 18, playerY + 9);
 }
